@@ -1,6 +1,6 @@
 # Statue Capital Network
 
-> **Status: built and tested; hardening still to do.** On 26 December 2026 the network was
+> **Status: ongoing.** Phases 0 to 5 are built and tested; Phase 6, hardening, is next. On 26 December 2026 the network was
 > designed (Phase 0) and built in Cisco Packet Tracer (Phases 1 to 5): eight VLANs on two
 > switches, routing between them on one router, DHCP and DNS, six access lists and NAT to a
 > simulated internet. Every phase has a record with its checks and the screenshots behind
@@ -81,7 +81,18 @@ in for the internet provider and a website. The lab file is in
 | 3 | DHCP and DNS: pools on `dc-01`, relay on `rtr-01`, guest pool, name records | Done, 26 Dec 2026 ([BUILD-02](records/BUILD-02-dhcp-and-dns.md)) |
 | 4 | Access rules: six lists, tested before and after | Done, 26 Dec 2026 ([BUILD-03](records/BUILD-03-access-rules.md)) |
 | 5 | NAT: one public address shared by the whole site | Done, 26 Dec 2026 ([BUILD-04](records/BUILD-04-nat.md)) |
-| 6 | Hardening: device passwords, SSH from `adm-01` only, unused ports off, native VLAN | Not started |
+| 6 | Hardening: device passwords, SSH from `adm-01` only, unused ports off, native VLAN | Next |
+
+## Address map
+
+![Every address in 172.20.0.0/24 as a grid of 256 squares, 16 to a row. Each VLAN's block is coloured and labelled on the right: Guest Wi-Fi /26, Office staff /27, Warehouse /27, Security /27, IT management /27, Finance /28, Customer service /28, Servers /28, and a spare /28 at the end. Gateways, fixed devices and addresses handed out by DHCP in the lab are marked; network and broadcast addresses are hatched. The panel on the right works out 172.20.0.227 (dc-01): network .224/28, mask 255.255.255.240, gateway .225, usable .225 to .238, broadcast .239.](assets/address-map.png)
+
+How the one /24 is split between the eight VLANs. Each row is 16 addresses, one /28, so a
+/27 takes two rows and a /26 takes four. The squares in strong colour are addresses in use
+in the lab: the gateway on `rtr-01` at the start of each block, the fixed devices, and the
+addresses DHCP handed out during the tests. The panel shows how one address is worked out
+to its network, mask, gateway and broadcast. The numbers behind it are in the
+[address plan](design/address-plan.md).
 
 ## Known gaps
 
@@ -99,7 +110,7 @@ in for the internet provider and a website. The lab file is in
 
 | Folder | Contents |
 |---|---|
-| `assets/` | The architecture diagram, light and dark, and a picture of the lab |
+| `assets/` | The architecture diagram, light and dark, a picture of the lab and the address map |
 | `scripts/` | The script that draws the diagram |
 | `design/` | The address plan and the access rules |
 | `records/` | Decision and build records, dated |
