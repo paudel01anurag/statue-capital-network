@@ -38,7 +38,17 @@ the design but not of the lab. The diagram is drawn by
 
 ## The lab
 
-![The Packet Tracer lab: rtr-01 above sw-core and sw-wh, one test device per VLAN below them, and isp-rtr with web-test on the right standing in for the internet.](assets/lab-topology.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lab-dark.svg">
+  <img src="assets/lab-light.svg" alt="Lab topology as built in Cisco Packet Tracer: rtr-01 (Cisco 2911) trunks to sw-core (Cisco 2960-24TT), which trunks to sw-wh (VLANs 40, 50, 70, 99). Eight test devices hang off sw-core and three off sw-wh, each labelled with its VLAN, address, DHCP or fixed, and switch port. rtr-01 G0/1 links to isp-rtr and web-test, a simulated internet on documentation addresses." width="100%">
+</picture>
+
+The same lab as it looks in Cisco Packet Tracer:
+
+<img src="assets/lab-topology.png" alt="Screenshot of the lab in Cisco Packet Tracer: rtr-01 above sw-core and sw-wh, one test device per VLAN below them, and isp-rtr with web-test on the right." width="75%">
+
+The drawn version above is made by [`scripts/make_lab.py`](scripts/make_lab.py) from the
+lab file and the saved configurations; every model, port and address in it matches them.
 
 The design has about 50 devices. The lab has one test device in each VLAN, which is enough
 to test every path and every access rule, plus a second router and a web server that stand
@@ -110,8 +120,8 @@ to its network, mask, gateway and broadcast. The numbers behind it are in the
 
 | Folder | Contents |
 |---|---|
-| `assets/` | The architecture diagram, light and dark, a picture of the lab and the address map |
-| `scripts/` | The script that draws the diagram |
+| `assets/` | The architecture diagram and the lab topology, light and dark, the Packet Tracer screenshot and the address map |
+| `scripts/` | The scripts that draw the architecture diagram and the lab topology |
 | `design/` | The address plan and the access rules |
 | `records/` | Decision and build records, dated |
 | `packet-tracer/` | The Packet Tracer file |
