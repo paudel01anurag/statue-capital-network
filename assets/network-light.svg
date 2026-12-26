@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1090" width="1400" height="1090" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" role="img" aria-label="Statue Capital office and warehouse network">
+<title>Statue Capital office and warehouse network</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f9fd"/><stop offset="1" stop-color="#eef2fb"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fbfcff"/></linearGradient>
+<linearGradient id="tunnel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10b981"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+<linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#10b981"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+<radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#6366f1" stop-opacity="0.10"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#06b6d4" stop-opacity="0.10"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0.45" stop-color="#06b6d4" stop-opacity="0.34"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#0f172a" fill-opacity="0.05"/></pattern>
+<filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#1e293b" flood-opacity="0.10"/></filter>
+<clipPath id="frame"><rect width="1400" height="1090" rx="18"/></clipPath>
+<marker id="tip-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M1 1l8 4-8 4z" fill="#06b6d4"/></marker>
+<marker id="tip-manage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M1 1l8 4-8 4z" fill="#7c3aed"/></marker>
+<marker id="tip-lookup" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M1 1l8 4-8 4z" fill="#5b6781"/></marker>
+</defs>
+<style>
+.flow{stroke-dasharray:7 13;animation:run 1.5s linear infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite;transform-origin:700px 420px}
+@keyframes run{to{stroke-dashoffset:-20}}
+@keyframes pulse{0%,100%{opacity:.55;transform:scale(.94)}50%{opacity:1;transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){.flow,.pulse{animation:none}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1400" height="1090" fill="url(#bg)"/>
+<circle cx="160" cy="60" r="460" fill="url(#glowA)"/>
+<circle cx="1220" cy="1060" r="520" fill="url(#glowB)"/>
+<rect width="1400" height="1090" fill="url(#dots)"/>
+</g>
+<rect x="0.5" y="0.5" width="1399" height="1089" rx="18" fill="none" stroke="#dbe2ef"/>
+<text x="36" y="42" font-size="9.5" font-weight="700" fill="#06b6d4" text-anchor="start" letter-spacing="1.3">STATUE CAPITAL · OFFICE AND WAREHOUSE NETWORK</text>
+<text x="36" y="76" font-size="27" font-weight="800" fill="#0f172a" text-anchor="start" letter-spacing="-0.4">Network architecture</text>
+<text x="36" y="101" font-size="13" font-weight="400" fill="#5b6781" text-anchor="start">Eight VLANs on two switches and one router. The web servers stay in the cloud and reach the finance server through a site-to-site VPN.</text>
+<text x="1364" y="42" font-size="9.5" font-weight="700" fill="#73809c" text-anchor="end" letter-spacing="1.3">DESIGN DRAFT · 25 DEC 2026</text>
+<rect x="36" y="130" width="430" height="200" rx="14" fill="url(#card)" stroke="#dbe2ef" filter="url(#shadow)"/>
+<rect x="54" y="148" width="34" height="34" rx="9.5" fill="#0284c7" fill-opacity="0.15" stroke="#0284c7" stroke-opacity="0.35"/>
+<g transform="translate(62.0 156.0) scale(0.9)" fill="none" stroke="#0284c7" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15.5a4 4 0 01.4-8 5 5 0 019.5 1.6 3.3 3.3 0 01-.6 6.4z"/></g>
+<text x="100" y="161" font-size="9.5" font-weight="700" fill="#73809c" text-anchor="start" letter-spacing="1.3">CLOUD PROVIDER</text>
+<text x="100" y="179" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">Rented · internet-facing</text>
+<rect x="54" y="206" width="188" height="104" rx="11" fill="#f4f7fc" stroke="#dbe2ef"/>
+<path d="M68 206.5h160" stroke="#d97706" stroke-width="3" stroke-linecap="round"/>
+<rect x="66" y="220" width="28" height="28" rx="7.8" fill="#d97706" fill-opacity="0.15" stroke="#d97706" stroke-opacity="0.35"/>
+<g transform="translate(71.0 225.0) scale(0.9)" fill="none" stroke="#d97706" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="14" height="6" rx="1.6"/><rect x="3" y="11" width="14" height="6" rx="1.6"/><path d="M6 6h.01M6 14h.01"/></g>
+<text x="102" y="239" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace">web-01</text>
+<text x="66" y="268" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="start">Main web server</text>
+<text x="66" y="285" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Store and app API</text>
+<circle cx="70" cy="298" r="3.2" fill="#d97706"/>
+<text x="79" y="302" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">Ubuntu Server</text>
+<rect x="258" y="206" width="188" height="104" rx="11" fill="#f4f7fc" stroke="#dbe2ef"/>
+<path d="M272 206.5h160" stroke="#d97706" stroke-width="3" stroke-linecap="round"/>
+<rect x="270" y="220" width="28" height="28" rx="7.8" fill="#d97706" fill-opacity="0.15" stroke="#d97706" stroke-opacity="0.35"/>
+<g transform="translate(275.0 225.0) scale(0.9)" fill="none" stroke="#d97706" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="14" height="6" rx="1.6"/><rect x="3" y="11" width="14" height="6" rx="1.6"/><path d="M6 6h.01M6 14h.01"/></g>
+<text x="306" y="239" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace">web-02</text>
+<text x="270" y="268" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="start">Peak-season server</text>
+<text x="270" y="285" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Copy of web-01</text>
+<circle cx="274" cy="298" r="3.2" fill="#d97706"/>
+<text x="283" y="302" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">Ubuntu Server</text>
+<path transform="translate(640 108)" d="M32 62C14 62 4 51 4 39C4 27 13 18 25 17C29 7 40 2 52 2C66 2 77 9 82 20C85 19 88 18 92 18C106 18 116 28 116 40C116 52 106 62 93 62Z" fill="url(#card)" stroke="#5b6781" stroke-opacity="0.7" stroke-width="1.4" filter="url(#shadow)"/>
+<g transform="translate(690 121) scale(0.85)" fill="none" stroke="#5b6781" stroke-width="1.7647058823529411" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.2"/><ellipse cx="10" cy="10" rx="3" ry="7.2"/><path d="M2.8 10h14.4"/></g>
+<text x="699" y="157" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">Internet</text>
+<text x="700" y="196" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="middle">Customers shop on the web servers</text>
+<path d="M638 150H474" stroke="#5b6781" stroke-width="1.6" stroke-dasharray="2 4" stroke-linecap="round" marker-end="url(#tip-lookup)"/>
+<text x="556" y="142" font-size="11" font-weight="600" fill="#5b6781" text-anchor="middle">HTTPS 443</text>
+<rect x="934" y="130" width="430" height="200" rx="14" fill="url(#card)" stroke="#dbe2ef" filter="url(#shadow)"/>
+<rect x="952" y="148" width="34" height="34" rx="9.5" fill="#7c3aed" fill-opacity="0.15" stroke="#7c3aed" stroke-opacity="0.35"/>
+<g transform="translate(960.0 156.0) scale(0.9)" fill="none" stroke="#7c3aed" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="7" r="2.8"/><path d="M2.5 16.5c.6-2.8 2.6-4.2 5-4.2s4.4 1.4 5 4.2"/><circle cx="14" cy="7.8" r="2.2"/><path d="M13.5 12.4c2 .2 3.4 1.5 4 4.1"/></g>
+<text x="998" y="161" font-size="9.5" font-weight="700" fill="#73809c" text-anchor="start" letter-spacing="1.3">REMOTE STAFF</text>
+<text x="998" y="179" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">Laptops at home</text>
+<text x="952" y="222" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="start">VPN users only</text>
+<text x="952" y="242" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">CEO · Finance Mgr · Accountant</text>
+<text x="952" y="260" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Customer service · IT team</text>
+<rect x="952" y="284" width="146" height="21" rx="6" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-opacity="0.30"/>
+<text x="962" y="298.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">Design only, not built</text>
+<path d="M762 150H926" stroke="#5b6781" stroke-width="1.6" stroke-dasharray="2 4" stroke-linecap="round" marker-end="url(#tip-lookup)"/>
+<text x="844" y="142" font-size="11" font-weight="600" fill="#5b6781" text-anchor="middle">Home internet</text>
+<path d="M700 212V362" stroke="#5b6781" stroke-width="1.8" stroke-linecap="round"/>
+<text x="712" y="262" font-size="11.5" font-weight="600" fill="#5b6781" text-anchor="start">ISP handoff</text>
+<text x="712" y="278" font-size="11" font-weight="400" fill="#5b6781" text-anchor="start">1 public address · PAT</text>
+<path d="M251 330C251 420 420 420 556 420" fill="none" stroke="url(#flow)" stroke-width="5" stroke-opacity="0.22" stroke-linecap="round"/>
+<path class="flow" d="M251 330C251 420 420 420 556 420" fill="none" stroke="#06b6d4" stroke-width="2.2" stroke-linecap="round" marker-end="url(#tip-flow)"/>
+<text x="270" y="452" font-size="12" font-weight="700" fill="#06b6d4" text-anchor="start">Site-to-site VPN</text>
+<text x="270" y="469" font-size="11" font-weight="400" fill="#5b6781" text-anchor="start">Store sync · web → fin-01 · TCP 3306</text>
+<path d="M1149 330C1149 420 980 420 844 420" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="6 6" stroke-linecap="round" marker-end="url(#tip-manage)"/>
+<text x="1130" y="452" font-size="12" font-weight="700" fill="#7c3aed" text-anchor="end">Staff VPN</text>
+<text x="1130" y="469" font-size="11" font-weight="400" fill="#5b6781" text-anchor="end">Design only</text>
+<circle class="pulse" cx="700" cy="420" r="112" fill="url(#halo)"/>
+<rect x="560" y="368" width="280" height="104" rx="20" fill="url(#tunnel)" filter="url(#shadow)"/>
+<g transform="translate(580 384) scale(1.4)" fill="none" stroke="#ffffff" stroke-width="1.4285714285714286" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="9" width="16" height="7" rx="2"/><path d="M5.5 12.5h.01M8.5 12.5h.01M6 9V5M14 9V3.5"/></g>
+<text x="620" y="398" font-size="17" font-weight="800" fill="#ffffff" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace">rtr-01</text>
+<text x="620" y="415" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="start">Edge router</text>
+<text x="580" y="442" font-size="11" font-weight="600" fill="#ffffff" text-anchor="start">NAT · access rules · routing</text>
+<text x="580" y="458" font-size="11" font-weight="600" fill="#ffffff" text-anchor="start">between VLANs · DHCP relay</text>
+<path d="M640 472C640 512 453 500 453 540" fill="none" stroke="#0f172a" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+<text x="662" y="506" font-size="11.5" font-weight="600" fill="#5b6781" text-anchor="start">802.1Q trunk · all VLANs</text>
+<rect x="303" y="540" width="300" height="88" rx="14" fill="url(#card)" stroke="#dbe2ef" filter="url(#shadow)"/>
+<path d="M317 540.5h272" stroke="#4f46e5" stroke-width="3" stroke-linecap="round"/>
+<rect x="317" y="558" width="32" height="32" rx="9.0" fill="#4f46e5" fill-opacity="0.15" stroke="#4f46e5" stroke-opacity="0.35"/>
+<g transform="translate(324.0 565.0) scale(0.9)" fill="none" stroke="#4f46e5" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5.5" width="16" height="9" rx="2"/><path d="M5 10h1.6M8.2 10h1.6M11.4 10h1.6M14.6 10h.4"/></g>
+<text x="359" y="574" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace">sw-core</text>
+<text x="359" y="591" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Office switch</text>
+<rect x="359" y="599" width="37" height="21" rx="6" fill="#4f46e5" fill-opacity="0.12" stroke="#4f46e5" stroke-opacity="0.30"/>
+<text x="369" y="613.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">PoE</text>
+<rect x="402" y="599" width="37" height="21" rx="6" fill="#4f46e5" fill-opacity="0.12" stroke="#4f46e5" stroke-opacity="0.30"/>
+<text x="412" y="613.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">STP</text>
+<rect x="445" y="599" width="66" height="21" rx="6" fill="#4f46e5" fill-opacity="0.12" stroke="#4f46e5" stroke-opacity="0.30"/>
+<text x="455" y="613.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">24 ports</text>
+<path d="M603 584H977" stroke="#0f172a" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+<text x="790" y="574" font-size="11.5" font-weight="600" fill="#5b6781" text-anchor="middle">802.1Q trunk · VLANs 40, 50, 70, 99</text>
+<rect x="977" y="540" width="300" height="88" rx="14" fill="url(#card)" stroke="#dbe2ef" filter="url(#shadow)"/>
+<path d="M991 540.5h272" stroke="#4f46e5" stroke-width="3" stroke-linecap="round"/>
+<rect x="991" y="558" width="32" height="32" rx="9.0" fill="#4f46e5" fill-opacity="0.15" stroke="#4f46e5" stroke-opacity="0.35"/>
+<g transform="translate(998.0 565.0) scale(0.9)" fill="none" stroke="#4f46e5" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5.5" width="16" height="9" rx="2"/><path d="M5 10h1.6M8.2 10h1.6M11.4 10h1.6M14.6 10h.4"/></g>
+<text x="1033" y="574" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace">sw-wh</text>
+<text x="1033" y="591" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Warehouse switch</text>
+<rect x="1033" y="599" width="37" height="21" rx="6" fill="#4f46e5" fill-opacity="0.12" stroke="#4f46e5" stroke-opacity="0.30"/>
+<text x="1043" y="613.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">PoE</text>
+<rect x="1076" y="599" width="37" height="21" rx="6" fill="#4f46e5" fill-opacity="0.12" stroke="#4f46e5" stroke-opacity="0.30"/>
+<text x="1086" y="613.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">STP</text>
+<rect x="1119" y="599" width="66" height="21" rx="6" fill="#4f46e5" fill-opacity="0.12" stroke="#4f46e5" stroke-opacity="0.30"/>
+<text x="1129" y="613.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">24 ports</text>
+<path d="M453 628V650" stroke="#dbe2ef" stroke-width="2"/>
+<rect x="36" y="650" width="834" height="352" rx="12" fill="#f4f7fc" fill-opacity="0.55" stroke="#dbe2ef" stroke-dasharray="5 5"/>
+<text x="52" y="669" font-size="9.5" font-weight="700" fill="#06b6d4" text-anchor="start" letter-spacing="1.3">OFFICE · ACCESS PORTS ON SW-CORE</text>
+<text x="854" y="669" font-size="9.5" font-weight="700" fill="#73809c" text-anchor="end" letter-spacing="1.3">5 VLANS</text>
+<rect x="52" y="684" width="152" height="300" rx="14" fill="url(#card)" stroke="#dbe2ef" filter="url(#shadow)"/>
+<path d="M66 684.5h124" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<rect x="64" y="700" width="30" height="30" rx="8.4" fill="#2563eb" fill-opacity="0.15" stroke="#2563eb" stroke-opacity="0.35"/>
+<g transform="translate(70.0 706.0) scale(0.9)" fill="none" stroke="#2563eb" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h14M5.5 14V9M10 14V5M14.5 14v-3"/></g>
+<text x="102" y="719" font-size="9.5" font-weight="700" fill="#2563eb" text-anchor="start" letter-spacing="1.3">VLAN 10</text>
+<text x="64" y="754" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Finance</text>
+<text x="64" y="776" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">ws · Finance Mgr</text>
+<text x="64" y="792" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">ws · Accountant</text>
+<path d="M64 912h128" stroke="#dbe2ef"/>
+<g transform="translate(64 922) scale(0.7)" fill="none" stroke="#059669" stroke-width="2.857142857142857" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5l3.6 3.6 7.4-7.6"/></g>
+<text x="83" y="934" font-size="11.5" font-weight="600" fill="#059669" text-anchor="start">fin-01: full app</text>
+<rect x="64" y="948" width="106" height="21" rx="6" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-opacity="0.30"/>
+<text x="74" y="962.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">/28 · 14 usable</text>
+<rect x="214" y="684" width="152" height="300" rx="14" fill="url(#card)" stroke="#dbe2ef" filter="url(#shadow)"/>
+<path d="M228 684.5h124" stroke="#0284c7" stroke-width="3" stroke-linecap="round"/>
+<rect x="226" y="700" width="30" height="30" rx="8.4" fill="#0284c7" fill-opacity="0.15" stroke="#0284c7" stroke-opacity="0.35"/>
+<g transform="translate(232.0 706.0) scale(0.9)" fill="none" stroke="#0284c7" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="7" r="2.8"/><path d="M2.5 16.5c.6-2.8 2.6-4.2 5-4.2s4.4 1.4 5 4.2"/><circle cx="14" cy="7.8" r="2.2"/><path d="M13.5 12.4c2 .2 3.4 1.5 4 4.1"/></g>
+<text x="264" y="719" font-size="9.5" font-weight="700" fill="#0284c7" text-anchor="start" letter-spacing="1.3">VLAN 20</text>
+<text x="226" y="754" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Customer service</text>
+<text x="226" y="776" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">ws · CS Lead</text>
+<text x="226" y="792" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">ws · CS rep ×2</text>
+<text x="226" y="808" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Talks to customers</text>
+<path d="M226 912h128" stroke="#dbe2ef"/>
+<g transform="translate(226 922) scale(0.7)" fill="none" stroke="#059669" stroke-width="2.857142857142857" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5l3.6 3.6 7.4-7.6"/></g>
+<text x="245" y="934" font-size="11.5" font-weight="600" fill="#059669" text-anchor="start">fin-01: orders</text>
+<rect x="226" y="948" width="106" height="21" rx="6" fill="#0284c7" fill-opacity="0.12" stroke="#0284c7" stroke-opacity="0.30"/>
+<text x="236" y="962.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">/28 · 14 usable</text>
+<rect x="376" y="684" width="152" height="300" rx="14" fill="url(#card)" stroke="#dbe2ef" filter="url(#shadow)"/>
+<path d="M390 684.5h124" stroke="#4f46e5" stroke-width="3" stroke-linecap="round"/>
+<rect x="388" y="700" width="30" height="30" rx="8.4" fill="#4f46e5" fill-opacity="0.15" stroke="#4f46e5" stroke-opacity="0.35"/>
+<g transform="translate(394.0 706.0) scale(0.9)" fill="none" stroke="#4f46e5" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="16" height="11" rx="2"/><path d="M10 14v3M6.5 17h7"/></g>
+<text x="426" y="719" font-size="9.5" font-weight="700" fill="#4f46e5" text-anchor="start" letter-spacing="1.3">VLAN 30</text>
+<text x="388" y="754" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Office staff</text>
+<text x="388" y="776" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="start">11 workstations:</text>
+<text x="388" y="792" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">CEO (fixed address)</text>
+<text x="388" y="808" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">HR · Sales</text>
+<text x="388" y="824" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Purchasing</text>
+<text x="388" y="840" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Marketing ×3</text>
+<text x="388" y="856" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Developers ×2</text>
+<text x="388" y="872" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">IT Mgr + Tech</text>
+<text x="388" y="888" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Office printer</text>
+<text x="388" y="904" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Meeting-room display</text>
+<path d="M388 912h128" stroke="#dbe2ef"/>
+<g transform="translate(388 922) scale(0.7)" fill="none" stroke="#e11d48" stroke-width="2.857142857142857" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.2"/><path d="M5 15L15 5"/></g>
+<text x="407" y="934" font-size="11.5" font-weight="600" fill="#e11d48" text-anchor="start">No fin-01 access</text>
+<rect x="388" y="948" width="106" height="21" rx="6" fill="#4f46e5" fill-opacity="0.12" stroke="#4f46e5" stroke-opacity="0.30"/>
+<text x="398" y="962.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">/27 · 30 usable</text>
+<rect x="538" y="684" width="152" height="300" rx="14" fill="url(#card)" stroke="#dbe2ef" filter="url(#shadow)"/>
+<path d="M552 684.5h124" stroke="#059669" stroke-width="3" stroke-linecap="round"/>
+<rect x="550" y="700" width="30" height="30" rx="8.4" fill="#059669" fill-opacity="0.15" stroke="#059669" stroke-opacity="0.35"/>
+<g transform="translate(556.0 706.0) scale(0.9)" fill="none" stroke="#059669" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="14" height="6" rx="1.6"/><rect x="3" y="11" width="14" height="6" rx="1.6"/><path d="M6 6h.01M6 14h.01"/></g>
+<text x="588" y="719" font-size="9.5" font-weight="700" fill="#059669" text-anchor="start" letter-spacing="1.3">VLAN 60</text>
+<text x="550" y="754" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Servers</text>
+<rect x="548" y="766" width="132" height="56" rx="9" fill="#f4f7fc" stroke="#dbe2ef"/>
+<text x="558" y="785" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace">fin-01</text>
+<text x="558" y="800" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Finance + orders</text>
+<circle cx="562" cy="811" r="3" fill="#2563eb"/>
+<text x="570" y="815" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">Windows Server</text>
+<rect x="548" y="830" width="132" height="56" rx="9" fill="#f4f7fc" stroke="#dbe2ef"/>
+<text x="558" y="849" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace">dc-01</text>
+<text x="558" y="864" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">AD · DNS · DHCP</text>
+<circle cx="562" cy="875" r="3" fill="#2563eb"/>
+<text x="570" y="879" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">Windows Server</text>
+<text x="550" y="903" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Fixed addresses</text>
+<path d="M550 912h128" stroke="#dbe2ef"/>
+<g transform="translate(550 922) scale(0.7)" fill="none" stroke="#059669" stroke-width="2.857142857142857" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="12" height="9" rx="2"/><path d="M6.6 9V6.6a3.4 3.4 0 016.8 0V9"/></g>
+<text x="569" y="934" font-size="11.5" font-weight="600" fill="#059669" text-anchor="start">3306: cloud + scan</text>
+<rect x="550" y="948" width="106" height="21" rx="6" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-opacity="0.30"/>
+<text x="560" y="962.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">/28 · 14 usable</text>
+<rect x="700" y="684" width="152" height="300" rx="14" fill="url(#card)" stroke="#dbe2ef" filter="url(#shadow)"/>
+<path d="M714 684.5h124" stroke="#7c3aed" stroke-width="3" stroke-linecap="round"/>
+<rect x="712" y="700" width="30" height="30" rx="8.4" fill="#7c3aed" fill-opacity="0.15" stroke="#7c3aed" stroke-opacity="0.35"/>
+<g transform="translate(718.0 706.0) scale(0.9)" fill="none" stroke="#7c3aed" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.8" cy="13.2" r="3.3"/><path d="M9.2 10.8L16.5 3.5M13.2 6.8l2.3 2.3"/></g>
+<text x="750" y="719" font-size="9.5" font-weight="700" fill="#7c3aed" text-anchor="start" letter-spacing="1.3">VLAN 70</text>
+<text x="712" y="754" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">IT management</text>
+<text x="712" y="776" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">adm-01 · admin PC</text>
+<text x="712" y="792" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">scan-01 · scanner</text>
+<text x="712" y="808" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Switch + router mgmt</text>
+<text x="712" y="824" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">AP + controller mgmt</text>
+<path d="M712 912h128" stroke="#dbe2ef"/>
+<g transform="translate(712 922) scale(0.7)" fill="none" stroke="#059669" stroke-width="2.857142857142857" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5l3.6 3.6 7.4-7.6"/></g>
+<text x="731" y="934" font-size="11.5" font-weight="600" fill="#059669" text-anchor="start">Only adm-01 SSH</text>
+<rect x="712" y="948" width="106" height="21" rx="6" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-opacity="0.30"/>
+<text x="722" y="962.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">/27 · 30 usable</text>
+<path d="M1127 628V650" stroke="#dbe2ef" stroke-width="2"/>
+<rect x="890" y="650" width="474" height="352" rx="12" fill="#f4f7fc" fill-opacity="0.55" stroke="#dbe2ef" stroke-dasharray="5 5"/>
+<text x="906" y="669" font-size="9.5" font-weight="700" fill="#06b6d4" text-anchor="start" letter-spacing="1.3">WAREHOUSE · ACCESS PORTS ON SW-WH</text>
+<text x="1348" y="669" font-size="9.5" font-weight="700" fill="#73809c" text-anchor="end" letter-spacing="1.3">3 VLANS</text>
+<rect x="906" y="684" width="140" height="300" rx="14" fill="url(#card)" stroke="#dbe2ef" filter="url(#shadow)"/>
+<path d="M920 684.5h112" stroke="#d97706" stroke-width="3" stroke-linecap="round"/>
+<rect x="918" y="700" width="30" height="30" rx="8.4" fill="#d97706" fill-opacity="0.15" stroke="#d97706" stroke-opacity="0.35"/>
+<g transform="translate(924.0 706.0) scale(0.9)" fill="none" stroke="#d97706" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2.8l6.5 3.4v7.6L10 17.2l-6.5-3.4V6.2z"/><path d="M3.5 6.2L10 9.6l6.5-3.4M10 9.6v7.6"/></g>
+<text x="956" y="719" font-size="9.5" font-weight="700" fill="#d97706" text-anchor="start" letter-spacing="1.3">VLAN 40</text>
+<text x="918" y="754" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Warehouse</text>
+<text x="918" y="776" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">ws · WH Lead</text>
+<text x="918" y="792" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">ws · WH Associate</text>
+<text x="918" y="808" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Label printer ×2</text>
+<text x="918" y="824" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Handhelds ×4, Wi-Fi</text>
+<path d="M918 912h116" stroke="#dbe2ef"/>
+<g transform="translate(918 922) scale(0.7)" fill="none" stroke="#059669" stroke-width="2.857142857142857" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5l3.6 3.6 7.4-7.6"/></g>
+<text x="937" y="934" font-size="11.5" font-weight="600" fill="#059669" text-anchor="start">fin-01, on site</text>
+<rect x="918" y="948" width="106" height="21" rx="6" fill="#d97706" fill-opacity="0.12" stroke="#d97706" stroke-opacity="0.30"/>
+<text x="928" y="962.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">/27 · 30 usable</text>
+<rect x="1057" y="684" width="140" height="300" rx="14" fill="url(#card)" stroke="#dbe2ef" filter="url(#shadow)"/>
+<path d="M1071 684.5h112" stroke="#e11d48" stroke-width="3" stroke-linecap="round"/>
+<rect x="1069" y="700" width="30" height="30" rx="8.4" fill="#e11d48" fill-opacity="0.15" stroke="#e11d48" stroke-opacity="0.35"/>
+<g transform="translate(1075.0 706.0) scale(0.9)" fill="none" stroke="#e11d48" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="11" height="8" rx="2"/><path d="M13 9l5-2.5v7L13 11"/></g>
+<text x="1107" y="719" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="start" letter-spacing="1.3">VLAN 50</text>
+<text x="1069" y="754" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Security</text>
+<text x="1069" y="776" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">IP camera ×8, PoE</text>
+<text x="1069" y="792" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">nvr-01 · recorder</text>
+<text x="1069" y="808" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Badge controller</text>
+<text x="1069" y="824" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">On both switches</text>
+<path d="M1069 912h116" stroke="#dbe2ef"/>
+<g transform="translate(1069 922) scale(0.7)" fill="none" stroke="#e11d48" stroke-width="2.857142857142857" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.2"/><path d="M5 15L15 5"/></g>
+<text x="1088" y="934" font-size="11.5" font-weight="600" fill="#e11d48" text-anchor="start">Only to nvr-01</text>
+<rect x="1069" y="948" width="106" height="21" rx="6" fill="#e11d48" fill-opacity="0.12" stroke="#e11d48" stroke-opacity="0.30"/>
+<text x="1079" y="962.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">/27 · 30 usable</text>
+<rect x="1208" y="684" width="140" height="300" rx="14" fill="url(#card)" stroke="#dbe2ef" filter="url(#shadow)"/>
+<path d="M1222 684.5h112" stroke="#5b6781" stroke-width="3" stroke-linecap="round"/>
+<rect x="1220" y="700" width="30" height="30" rx="8.4" fill="#5b6781" fill-opacity="0.15" stroke="#5b6781" stroke-opacity="0.35"/>
+<g transform="translate(1226.0 706.0) scale(0.9)" fill="none" stroke="#5b6781" stroke-width="1.777777777777778" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8a11 11 0 0115 0M5 11a7.2 7.2 0 0110 0M7.5 14a3.4 3.4 0 015 0"/><circle cx="10" cy="16.6" r=".6"/></g>
+<text x="1258" y="719" font-size="9.5" font-weight="700" fill="#5b6781" text-anchor="start" letter-spacing="1.3">VLAN 99</text>
+<text x="1220" y="754" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Guest Wi-Fi</text>
+<text x="1220" y="776" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Visitor phones</text>
+<text x="1220" y="792" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">SSID SC-Guest</text>
+<text x="1220" y="808" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">On 4 access points</text>
+<text x="1220" y="824" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Own pool on rtr-01</text>
+<text x="1220" y="840" font-size="11.5" font-weight="400" fill="#5b6781" text-anchor="start">Public DNS</text>
+<path d="M1220 912h116" stroke="#dbe2ef"/>
+<g transform="translate(1220 922) scale(0.7)" fill="none" stroke="#e11d48" stroke-width="2.857142857142857" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.2"/><path d="M5 15L15 5"/></g>
+<text x="1239" y="934" font-size="11.5" font-weight="600" fill="#e11d48" text-anchor="start">Internet only</text>
+<rect x="1220" y="948" width="106" height="21" rx="6" fill="#5b6781" fill-opacity="0.12" stroke="#5b6781" stroke-opacity="0.30"/>
+<text x="1230" y="962.6" font-size="11" font-weight="500" fill="#0f172a" text-anchor="start">/26 · 62 usable</text>
+<path d="M36 1044h44" stroke="#06b6d4" stroke-width="2.2" class="flow" stroke-linecap="round" marker-end="url(#tip-flow)"/>
+<text x="92" y="1048" font-size="12" font-weight="400" fill="#5b6781" text-anchor="start">Site-to-site VPN</text>
+<path d="M236 1044h44" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="6 6" stroke-linecap="round" marker-end="url(#tip-manage)"/>
+<text x="292" y="1048" font-size="12" font-weight="400" fill="#5b6781" text-anchor="start">Staff VPN (design only)</text>
+<path d="M476 1044h44" stroke="#0f172a" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+<text x="532" y="1048" font-size="12" font-weight="400" fill="#5b6781" text-anchor="start">802.1Q trunk</text>
+<g transform="translate(640 1036) scale(0.75)" fill="none" stroke="#059669" stroke-width="2.6666666666666665" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5l3.6 3.6 7.4-7.6"/></g>
+<text x="662" y="1048" font-size="12" font-weight="400" fill="#5b6781" text-anchor="start">Allowed</text>
+<g transform="translate(732 1036) scale(0.75)" fill="none" stroke="#e11d48" stroke-width="2.6666666666666665" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.2"/><path d="M5 15L15 5"/></g>
+<text x="754" y="1048" font-size="12" font-weight="400" fill="#5b6781" text-anchor="start">Blocked by access rules</text>
+<text x="1364" y="1048" font-size="12" font-weight="400" fill="#5b6781" text-anchor="end">Fictional company · to be simulated in Cisco Packet Tracer</text>
+</svg>
