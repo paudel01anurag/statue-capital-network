@@ -1,4 +1,4 @@
-# Statue Capital Network
+# Statue Capital Inc. Network
 
 > **Status: complete (version 1.0, 26 December 2026).** The network was designed (Phase 0)
 > and built in Cisco Packet Tracer (Phases 1 to 5): eight VLANs on two switches, routing

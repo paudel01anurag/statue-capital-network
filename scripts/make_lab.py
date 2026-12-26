@@ -142,8 +142,8 @@ def build(c):
 
     add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" '
         f'height="{H}" font-family="{SANS}" role="img" '
-        f'aria-label="Statue Capital lab topology, as built in Cisco Packet Tracer">')
-    add('<title>Statue Capital lab topology, as built in Cisco Packet Tracer</title>')
+        f'aria-label="Statue Capital Inc. lab topology, as built in Cisco Packet Tracer">')
+    add('<title>Statue Capital Inc. lab topology, as built in Cisco Packet Tracer</title>')
     add(f'''<defs>
 <pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="{c["grid"]}" stroke-width="1"/></pattern>
 <pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#g1)"/><path d="M100 0H0V100" fill="none" stroke="{c["grid2"]}" stroke-width="1"/></pattern>
@@ -160,7 +160,7 @@ def build(c):
     # Title block
     add(f'<rect x="16" y="16" width="{W - 32}" height="96" fill="{c["bg"]}" '
         f'stroke="{c["border"]}" stroke-width="0.6"/>')
-    label(36, 42, "Statue Capital  /  lab topology  /  as built 26 Dec 2026", c["accent"])
+    label(36, 42, "Statue Capital Inc.  /  lab topology  /  as built 26 Dec 2026", c["accent"])
     text(36, 74, "LAB TOPOLOGY", 26, weight="800", family=MONO, spacing="2")
     text(36, 98, "One test device per VLAN, two switches, the edge router, and a second router "
          "with a web server standing in for the internet.", 12.5, c["muted"])

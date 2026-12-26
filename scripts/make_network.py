@@ -197,8 +197,8 @@ def build(c):
 
     add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" '
         f'height="{H}" font-family="{SANS}" role="img" '
-        f'aria-label="Statue Capital office and warehouse network">')
-    add('<title>Statue Capital office and warehouse network</title>')
+        f'aria-label="Statue Capital Inc. office and warehouse network">')
+    add('<title>Statue Capital Inc. office and warehouse network</title>')
     add(f'''<defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c["bg1"]}"/><stop offset="1" stop-color="{c["bg2"]}"/></linearGradient>
 <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{c["card1"]}"/><stop offset="1" stop-color="{c["card2"]}"/></linearGradient>
@@ -233,7 +233,7 @@ def build(c):
         f'stroke="{c["line"]}"/>')
 
     # Heading
-    eyebrow(36, 42, "Statue Capital · office and warehouse network", c["tunnel2"])
+    eyebrow(36, 42, "Statue Capital Inc. · office and warehouse network", c["tunnel2"])
     text(36, 76, "Network architecture", 27, weight="800", spacing="-0.4")
     text(36, 101, "Eight VLANs on two switches and one router. The web servers stay in the "
          "cloud and reach the finance server through a site-to-site VPN.", 13, c["muted"])
