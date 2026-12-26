@@ -1,14 +1,14 @@
 # Statue Capital Network
 
-> **Status: ongoing.** Phases 0 to 5 are built and tested; Phase 6, hardening, is next. On 26 December 2026 the network was
-> designed (Phase 0) and built in Cisco Packet Tracer (Phases 1 to 5): eight VLANs on two
-> switches, routing between them on one router, DHCP and DNS, six access lists and NAT to a
-> simulated internet. Every phase has a record with its checks and the screenshots behind
-> them: 32 checks, all with the expected result, one only after a fix
+> **Status: complete (version 1.0, 26 December 2026).** The network was designed (Phase 0)
+> and built in Cisco Packet Tracer (Phases 1 to 5): eight VLANs on two switches, routing
+> between them on one router, DHCP and DNS, six access lists and NAT to a simulated
+> internet. Every phase has a record with its checks and the screenshots behind them:
+> 32 checks, all with the expected result, one only after a fix
 > ([BUILD-01](records/BUILD-01-switching-and-routing.md) to
-> [BUILD-04](records/BUILD-04-nat.md)). Not yet done: protecting the network devices
-> themselves (passwords, SSH limited to the admin workstation, unused ports switched off).
-> The [known gaps](#known-gaps) section lists them.
+> [BUILD-04](records/BUILD-04-nat.md)). Hardening the network devices themselves
+> (passwords, SSH limited to the admin workstation, unused ports switched off) was left out
+> of this version and is listed under [known gaps](#known-gaps) as future work.
 
 > **This is a simulation.** Statue Capital Inc. is a fictional company. The network is
 > built in Cisco Packet Tracer, a network simulator, not on real equipment. Every approval
@@ -81,7 +81,7 @@ in for the internet provider and a website. The lab file is in
 | 3 | DHCP and DNS: pools on `dc-01`, relay on `rtr-01`, guest pool, name records | Done, 26 Dec 2026 ([BUILD-02](records/BUILD-02-dhcp-and-dns.md)) |
 | 4 | Access rules: six lists, tested before and after | Done, 26 Dec 2026 ([BUILD-03](records/BUILD-03-access-rules.md)) |
 | 5 | NAT: one public address shared by the whole site | Done, 26 Dec 2026 ([BUILD-04](records/BUILD-04-nat.md)) |
-| 6 | Hardening: device passwords, SSH from `adm-01` only, unused ports off, native VLAN | Next |
+| 6 | Hardening: device passwords, SSH from `adm-01` only, unused ports off, native VLAN | Not in version 1.0; future work |
 
 ## Address map
 
@@ -96,7 +96,7 @@ to its network, mask, gateway and broadcast. The numbers behind it are in the
 
 ## Known gaps
 
-- **Network devices are not hardened.** No passwords, no SSH, management not limited to
+- **Network devices are not hardened** (future work, Phase 6). No passwords, no SSH, management not limited to
   `adm-01`; spare switch ports are enabled and in VLAN 1, and the trunks use VLAN 1 as the
   native VLAN.
 - **The Servers VLAN has no access list.** Servers can start connections to any VLAN and to
