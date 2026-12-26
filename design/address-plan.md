@@ -55,6 +55,26 @@ The gateway is the first usable address. It is the VLAN's subinterface on `rtr-0
 | Who | How |
 |---|---|
 | Servers, router, switches, access points, cameras, printers | Fixed addresses |
-| CEO laptop | DHCP reservation, so the access rule for finance reports can name it |
+| CEO laptop | Fixed address 172.20.0.67, from Office's kept range, so access rule 5 can name it. The design calls for a DHCP reservation; Packet Tracer's DHCP server has none |
 | Other staff devices | DHCP from `dc-01`, relayed by `rtr-01` |
 | Guest Wi-Fi | DHCP from a pool on `rtr-01`, so guests never reach `dc-01` |
+
+## Fixed addresses used in the lab
+
+| Device | Address |
+|---|---|
+| `fin-01` | 172.20.0.226 |
+| `dc-01` | 172.20.0.227 |
+| `adm-01` | 172.20.0.162 |
+| `scan-01` | 172.20.0.163 |
+| `ceo-laptop` | 172.20.0.67 |
+| `cam-test` | 172.20.0.130 |
+
+## The internet edge in the lab
+
+These use ranges reserved for documentation (RFC 5737), which belong to no one.
+
+| Network | Use |
+|---|---|
+| 203.0.113.0/30 | Link to the simulated ISP: `isp-rtr` .1, `rtr-01` .2, the company's one public address |
+| 198.51.100.0/24 | The simulated internet: `isp-rtr` .1, `web-test` .10 |

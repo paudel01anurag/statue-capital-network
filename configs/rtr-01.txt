@@ -9,7 +9,12 @@ hostname rtr-01
 !
 !
 !
+ip dhcp excluded-address 172.20.0.1
 !
+ip dhcp pool GUEST
+ network 172.20.0.0 255.255.255.192
+ default-router 172.20.0.1
+ dns-server 9.9.9.9
 !
 !
 !
@@ -50,47 +55,66 @@ interface GigabitEthernet0/0.10
  description Finance gateway
  encapsulation dot1Q 10
  ip address 172.20.0.193 255.255.255.240
+ ip helper-address 172.20.0.227
+ ip nat inside
+ ip access-group ACL-FINANCE in
 !
 interface GigabitEthernet0/0.20
  description Customer service gateway
  encapsulation dot1Q 20
  ip address 172.20.0.209 255.255.255.240
+ ip helper-address 172.20.0.227
+ ip nat inside
+ ip access-group ACL-CS in
 !
 interface GigabitEthernet0/0.30
  description Office staff gateway
  encapsulation dot1Q 30
  ip address 172.20.0.65 255.255.255.224
+ ip helper-address 172.20.0.227
+ ip nat inside
+ ip access-group ACL-OFFICE in
 !
 interface GigabitEthernet0/0.40
  description Warehouse gateway
  encapsulation dot1Q 40
  ip address 172.20.0.97 255.255.255.224
+ ip helper-address 172.20.0.227
+ ip nat inside
+ ip access-group ACL-WAREHOUSE in
 !
 interface GigabitEthernet0/0.50
  description Security gateway
  encapsulation dot1Q 50
  ip address 172.20.0.129 255.255.255.224
+ ip nat inside
+ ip access-group ACL-SECURITY in
 !
 interface GigabitEthernet0/0.60
  description Servers gateway
  encapsulation dot1Q 60
  ip address 172.20.0.225 255.255.255.240
+ ip nat inside
 !
 interface GigabitEthernet0/0.70
  description IT management gateway
  encapsulation dot1Q 70
  ip address 172.20.0.161 255.255.255.224
+ ip nat inside
 !
 interface GigabitEthernet0/0.99
  description Guest Wi-Fi gateway
  encapsulation dot1Q 99
  ip address 172.20.0.1 255.255.255.192
+ ip nat inside
+ ip access-group ACL-GUEST in
 !
 interface GigabitEthernet0/1
- no ip address
+ description ISP handoff
+ ip address 203.0.113.2 255.255.255.252
+ ip nat outside
  duplex auto
  speed auto
- shutdown
 !
 interface GigabitEthernet0/2
  no ip address
@@ -102,11 +126,122 @@ interface Vlan1
  no ip address
  shutdown
 !
+ip nat inside source list NAT-INSIDE interface GigabitEthernet0/1 overload
 ip classless
+ip route 0.0.0.0 0.0.0.0 203.0.113.1 
 !
 ip flow-export version 9
 !
 !
+ip access-list extended ACL-FINANCE
+ remark DHCP requests, relayed to dc-01
+ permit udp any any eq bootps
+ remark Rule 6: dc-01 services
+ permit udp 172.20.0.192 0.0.0.15 host 172.20.0.227 eq domain
+ permit tcp 172.20.0.192 0.0.0.15 host 172.20.0.227 eq domain
+ permit tcp 172.20.0.192 0.0.0.15 host 172.20.0.227 eq 88
+ permit udp 172.20.0.192 0.0.0.15 host 172.20.0.227 eq 88
+ permit tcp 172.20.0.192 0.0.0.15 host 172.20.0.227 eq 389
+ permit tcp 172.20.0.192 0.0.0.15 host 172.20.0.227 eq 445
+ permit udp 172.20.0.192 0.0.0.15 host 172.20.0.227 eq 123
+ remark Rule 4: fin-01 application, web as the stand-in
+ permit tcp 172.20.0.192 0.0.0.15 host 172.20.0.226 eq www
+ permit tcp 172.20.0.192 0.0.0.15 host 172.20.0.226 eq 443
+ permit icmp 172.20.0.192 0.0.0.15 host 172.20.0.226 echo
+ remark Rules 2 and 3: replies to IT management, and the scanner
+ permit tcp 172.20.0.192 0.0.0.15 172.20.0.160 0.0.0.31 established
+ permit icmp 172.20.0.192 0.0.0.15 172.20.0.160 0.0.0.31 echo-reply
+ permit ip 172.20.0.192 0.0.0.15 host 172.20.0.163
+ remark Rule 11: block the rest of the inside
+ deny ip 172.20.0.192 0.0.0.15 172.20.0.0 0.0.0.255
+ remark Rule 10: everything else is the internet
+ permit ip 172.20.0.192 0.0.0.15 any
+ip access-list extended ACL-CS
+ remark DHCP requests
+ permit udp any any eq bootps
+ remark Rule 6: dc-01 services
+ permit udp 172.20.0.208 0.0.0.15 host 172.20.0.227 eq domain
+ permit tcp 172.20.0.208 0.0.0.15 host 172.20.0.227 eq domain
+ permit tcp 172.20.0.208 0.0.0.15 host 172.20.0.227 eq 88
+ permit udp 172.20.0.208 0.0.0.15 host 172.20.0.227 eq 88
+ permit tcp 172.20.0.208 0.0.0.15 host 172.20.0.227 eq 389
+ permit tcp 172.20.0.208 0.0.0.15 host 172.20.0.227 eq 445
+ permit udp 172.20.0.208 0.0.0.15 host 172.20.0.227 eq 123
+ remark Rule 4: fin-01 application
+ permit tcp 172.20.0.208 0.0.0.15 host 172.20.0.226 eq www
+ permit tcp 172.20.0.208 0.0.0.15 host 172.20.0.226 eq 443
+ permit icmp 172.20.0.208 0.0.0.15 host 172.20.0.226 echo
+ remark Rules 2 and 3: replies to IT management, and the scanner
+ permit tcp 172.20.0.208 0.0.0.15 172.20.0.160 0.0.0.31 established
+ permit icmp 172.20.0.208 0.0.0.15 172.20.0.160 0.0.0.31 echo-reply
+ permit ip 172.20.0.208 0.0.0.15 host 172.20.0.163
+ remark Rule 11: block the rest of the inside
+ deny ip 172.20.0.208 0.0.0.15 172.20.0.0 0.0.0.255
+ remark Rule 10: internet
+ permit ip 172.20.0.208 0.0.0.15 any
+ip access-list extended ACL-WAREHOUSE
+ remark DHCP requests
+ permit udp any any eq bootps
+ remark Rule 6: dc-01 services
+ permit udp 172.20.0.96 0.0.0.31 host 172.20.0.227 eq domain
+ permit tcp 172.20.0.96 0.0.0.31 host 172.20.0.227 eq domain
+ permit tcp 172.20.0.96 0.0.0.31 host 172.20.0.227 eq 88
+ permit udp 172.20.0.96 0.0.0.31 host 172.20.0.227 eq 88
+ permit tcp 172.20.0.96 0.0.0.31 host 172.20.0.227 eq 389
+ permit tcp 172.20.0.96 0.0.0.31 host 172.20.0.227 eq 445
+ permit udp 172.20.0.96 0.0.0.31 host 172.20.0.227 eq 123
+ remark Rule 4: fin-01 application, on site
+ permit tcp 172.20.0.96 0.0.0.31 host 172.20.0.226 eq www
+ permit tcp 172.20.0.96 0.0.0.31 host 172.20.0.226 eq 443
+ permit icmp 172.20.0.96 0.0.0.31 host 172.20.0.226 echo
+ remark Rules 2 and 3: replies to IT management, and the scanner
+ permit tcp 172.20.0.96 0.0.0.31 172.20.0.160 0.0.0.31 established
+ permit icmp 172.20.0.96 0.0.0.31 172.20.0.160 0.0.0.31 echo-reply
+ permit ip 172.20.0.96 0.0.0.31 host 172.20.0.163
+ remark Rule 11: block the rest of the inside
+ deny ip 172.20.0.96 0.0.0.31 172.20.0.0 0.0.0.255
+ remark Rule 10: internet
+ permit ip 172.20.0.96 0.0.0.31 any
+ip access-list extended ACL-OFFICE
+ remark DHCP requests
+ permit udp any any eq bootps
+ remark Rule 6: dc-01 services
+ permit udp 172.20.0.64 0.0.0.31 host 172.20.0.227 eq domain
+ permit tcp 172.20.0.64 0.0.0.31 host 172.20.0.227 eq domain
+ permit tcp 172.20.0.64 0.0.0.31 host 172.20.0.227 eq 88
+ permit udp 172.20.0.64 0.0.0.31 host 172.20.0.227 eq 88
+ permit tcp 172.20.0.64 0.0.0.31 host 172.20.0.227 eq 389
+ permit tcp 172.20.0.64 0.0.0.31 host 172.20.0.227 eq 445
+ permit udp 172.20.0.64 0.0.0.31 host 172.20.0.227 eq 123
+ remark Rule 5: CEO laptop only to fin-01
+ permit tcp host 172.20.0.67 host 172.20.0.226 eq www
+ permit tcp host 172.20.0.67 host 172.20.0.226 eq 443
+ permit icmp host 172.20.0.67 host 172.20.0.226 echo
+ remark Rules 2 and 3: replies to IT management, and the scanner
+ permit tcp 172.20.0.64 0.0.0.31 172.20.0.160 0.0.0.31 established
+ permit icmp 172.20.0.64 0.0.0.31 172.20.0.160 0.0.0.31 echo-reply
+ permit ip 172.20.0.64 0.0.0.31 host 172.20.0.163
+ remark Rules 7 and 11: block the rest of the inside, fin-01 included
+ deny ip 172.20.0.64 0.0.0.31 172.20.0.0 0.0.0.255
+ remark Rule 10: internet
+ permit ip 172.20.0.64 0.0.0.31 any
+ip access-list extended ACL-SECURITY
+ remark Rules 2 and 3: answers to IT management, and the scanner
+ permit tcp 172.20.0.128 0.0.0.31 172.20.0.160 0.0.0.31 established
+ permit icmp 172.20.0.128 0.0.0.31 172.20.0.160 0.0.0.31 echo-reply
+ permit ip 172.20.0.128 0.0.0.31 host 172.20.0.163
+ remark Rule 8: nothing else leaves the Security VLAN
+ deny ip any any
+ip access-list extended ACL-GUEST
+ remark DHCP requests to rtr-01's own pool
+ permit udp any any eq bootps
+ remark Rule 9: nothing inside
+ deny ip 172.20.0.0 0.0.0.63 172.20.0.0 0.0.0.255
+ remark Internet only
+ permit ip 172.20.0.0 0.0.0.63 any
+ip access-list standard NAT-INSIDE
+ remark Who gets translated: our whole inside block
+ permit 172.20.0.0 0.0.0.255
 !
 !
 !

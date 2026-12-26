@@ -52,8 +52,16 @@ interface FastEthernet0/6
  spanning-tree portfast
 !
 interface FastEthernet0/7
+ description ceo-laptop
+ switchport access vlan 30
+ switchport mode access
+ spanning-tree portfast
 !
 interface FastEthernet0/8
+ description scan-01
+ switchport access vlan 70
+ switchport mode access
+ spanning-tree portfast
 !
 interface FastEthernet0/9
 !
