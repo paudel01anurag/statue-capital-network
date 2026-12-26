@@ -45,7 +45,7 @@ the design but not of the lab. The diagram is drawn by
 
 The same lab as it looks in Cisco Packet Tracer:
 
-<img src="assets/lab-topology.png" alt="Screenshot of the lab in Cisco Packet Tracer: rtr-01 above sw-core and sw-wh, one test device per VLAN below them, and isp-rtr with web-test on the right." width="75%">
+![Screenshot of the lab in Cisco Packet Tracer, logical view: rtr-01 above sw-core and sw-wh, one test device per VLAN below them, and isp-rtr with web-test on the right.](assets/lab-topology.png)
 
 The drawn version above is made by [`scripts/make_lab.py`](scripts/make_lab.py) from the
 lab file and the saved configurations; every model, port and address in it matches them.
