@@ -2,8 +2,12 @@
 
 > **Status: in progress.** The design (Phase 0) was completed on 26 December 2026: the
 > devices, the eight VLANs, the address plan, the access rules and the routing method are
-> decided and written down. Nothing has been built yet. The [phase list](#phases) below
-> shows what is done.
+> decided and written down. Switching (Phase 1) and routing between VLANs (Phase 2) were
+> built and tested in Packet Tracer the same day: a finance workstation reaches an office
+> workstation through the router, one hop away
+> ([BUILD-01](records/BUILD-01-switching-and-routing.md)). No access rules are in place
+> yet, so every VLAN can still reach every other. The [phase list](#phases) below shows
+> what is done.
 
 > **This is a simulation.** Statue Capital Inc. is a fictional company. The network is
 > built in Cisco Packet Tracer, a network simulator, not on real equipment. Every approval
@@ -38,13 +42,19 @@ drawn by [`scripts/make_network.py`](scripts/make_network.py).
 | [Access rules](design/access-rules.md) | Who may talk to whom, as planned |
 | [DEC-001](records/DEC-001-router-on-a-stick.md) | Why the VLANs are routed by a router on a stick |
 
+## Records
+
+| Record | Date | What |
+|---|---|---|
+| [BUILD-01](records/BUILD-01-switching-and-routing.md) | 26 Dec 2026 | VLANs, trunks, access ports and routing between VLANs, with six checks |
+
 ## Phases
 
 | Phase | What | Status |
 |---|---|---|
 | 0 | Design: devices, VLANs, address plan, access rules, routing method | Done, 26 Dec 2026 |
-| 1 | Switching: VLANs, access ports, 802.1Q trunk, spanning tree | Not started |
-| 2 | Routing: subinterfaces on `rtr-01`, default gateways | Not started |
+| 1 | Switching: VLANs, access ports, 802.1Q trunk, spanning tree | Done, 26 Dec 2026 ([BUILD-01](records/BUILD-01-switching-and-routing.md)) |
+| 2 | Routing: subinterfaces on `rtr-01`, default gateways | Done, 26 Dec 2026 ([BUILD-01](records/BUILD-01-switching-and-routing.md)) |
 | 3 | DHCP and DNS: scopes on `dc-01`, relay on `rtr-01`, guest pool, reservations | Not started |
 | 4 | Access rules: the planned rules, tested before and after | Not started |
 | 5 | NAT: one public address shared by the whole site | Not started |
